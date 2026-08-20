@@ -43,7 +43,6 @@ export {
   binaryExists,
   findBinary,
 } from "./binary.js";
-export { closeLibrary } from "./ffi.js";
 export type {
   DbHealth,
   DirItem,
@@ -75,6 +74,7 @@ export type {
 } from "./fff-api.js";
 // Result helpers
 export { err, ok } from "./fff-api.js";
+export { closeLibrary } from "./ffi.js";
 export { FileFinder } from "./finder.js";
 export {
   getLibExtension,

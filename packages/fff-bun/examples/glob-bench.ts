@@ -1,4 +1,5 @@
 #!/usr/bin/env bun
+
 /**
  * Glob benchmark: fff.glob vs Bun.Glob vs npm `glob`.
  *
@@ -18,8 +19,8 @@
  *   bun add glob
  */
 
-import { performance } from "node:perf_hooks";
 import { resolve } from "node:path";
+import { performance } from "node:perf_hooks";
 import { Glob as BunGlob } from "bun";
 import { FileFinder } from "../src/index";
 
@@ -30,7 +31,7 @@ try {
   const mod: {
     glob: (pattern: string, opts: { cwd: string }) => Promise<string[]>;
   } =
-    // @ts-ignore - optional peer; resolved at runtime, may be absent
+    // @ts-expect-error - optional peer; resolved at runtime, may be absent
     await import("glob");
   npmGlob = mod.glob;
 } catch {
