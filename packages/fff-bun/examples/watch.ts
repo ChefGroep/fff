@@ -1,6 +1,6 @@
 #!/usr/bin/env bun
-import { FileFinder } from "../src/index";
 import type { WatchEvent } from "../src/index";
+import { FileFinder } from "../src/index";
 
 const KIND = {
   created: "+ created ",

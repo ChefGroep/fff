@@ -8,6 +8,26 @@
  * All methods return Result types for explicit error handling.
  */
 
+import type {
+  DirSearchOptions,
+  DirSearchResult,
+  FileFinderApi,
+  GlobOptions,
+  GrepOptions,
+  GrepResult,
+  HealthCheck,
+  InitOptions,
+  MixedSearchResult,
+  MultiGrepOptions,
+  Result,
+  ScanProgress,
+  SearchOptions,
+  SearchResult,
+  WatchBatchCallback,
+  WatchOptions,
+  WatchUnsubscribe,
+} from "./fff-api.js";
+import { err } from "./fff-api.js";
 import {
   ensureLoaded,
   ffiCreate,
@@ -34,28 +54,6 @@ import {
   isAvailable,
   type NativeHandle,
 } from "./ffi.js";
-
-import type {
-  DirSearchOptions,
-  DirSearchResult,
-  FileFinderApi,
-  GlobOptions,
-  GrepOptions,
-  GrepResult,
-  HealthCheck,
-  InitOptions,
-  MixedSearchResult,
-  MultiGrepOptions,
-  Result,
-  ScanProgress,
-  SearchOptions,
-  SearchResult,
-  WatchBatchCallback,
-  WatchOptions,
-  WatchUnsubscribe,
-} from "./fff-api.js";
-
-import { err } from "./fff-api.js";
 
 /**
  * FileFinder - Fast file finder with fuzzy search

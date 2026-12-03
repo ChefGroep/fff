@@ -9,7 +9,26 @@
  */
 
 import { FFIType, JSCallback, type Pointer } from "bun:ffi";
-
+import type {
+  DirSearchOptions,
+  DirSearchResult,
+  InitOptions as FFFInitOptions,
+  FileFinderApi,
+  GlobOptions,
+  GrepOptions,
+  GrepResult,
+  HealthCheck,
+  MixedSearchResult,
+  MultiGrepOptions,
+  Result,
+  ScanProgress,
+  SearchOptions,
+  SearchResult,
+  WatchBatchCallback,
+  WatchOptions,
+  WatchUnsubscribe,
+} from "./fff-api";
+import { err } from "./fff-api";
 import {
   ensureLoaded,
   ffiCreate,
@@ -37,28 +56,6 @@ import {
   type NativeHandle,
   readWatchEventBatch,
 } from "./ffi";
-
-import type {
-  DirSearchOptions,
-  DirSearchResult,
-  InitOptions as FFFInitOptions,
-  FileFinderApi,
-  GlobOptions,
-  GrepOptions,
-  GrepResult,
-  HealthCheck,
-  MixedSearchResult,
-  MultiGrepOptions,
-  Result,
-  ScanProgress,
-  SearchOptions,
-  SearchResult,
-  WatchBatchCallback,
-  WatchOptions,
-  WatchUnsubscribe,
-} from "./fff-api";
-
-import { err } from "./fff-api";
 
 /**
  * FileFinder - Fast file finder with fuzzy search
